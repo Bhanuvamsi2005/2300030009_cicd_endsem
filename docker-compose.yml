@@ -1,0 +1,10 @@
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: hospital_frontend_tomcat
+    ports:
+      - "9092:8080"   
+    restart: always
